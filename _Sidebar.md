@@ -1,9 +1,12 @@
 [Home](https://github.com/xImAnton/mcweb/wiki)  
 [App Overview](https://github.com/xImAnton/mcweb/wiki/App-Overview)  
+[Server Creation](https://github.com/xImAnton/mcweb/wiki/Server-Creation)  
 &nbsp;&nbsp;&nbsp;&nbsp;[General](https://github.com/xImAnton/mcweb/wiki/General)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Player](https://github.com/xImAnton/mcweb/wiki/Player)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Console](
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;[Console](https://github.com/xImAnton/mcweb/wiki/Console)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Backups](https://github.com/xImAnton/mcweb/wiki/Backups)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Settings](https://github.com/xImAnton/mcweb/wiki/Settings)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Mods](https://github.com/xImAnton/mcweb/wiki/Mods)  
+&nbsp;&nbsp;&nbsp;&nbsp;[World Management](https://github.com/xImAnton/mcweb/wiki/World-Management)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Dynamic Server Management](https://github.com/xImAnton/mcweb/wiki/Dynamic-Server-Management)  
+&nbsp;&nbsp;&nbsp;&nbsp;[User Management](https://github.com/xImAnton/mcweb/wiki/User-Management)  
