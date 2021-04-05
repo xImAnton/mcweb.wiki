@@ -8,10 +8,10 @@ MCWeb also has a few features that are not integrated into any Minecraft server.
 Servers can be created with a simple menu where you just have to choose the server type (e.g. Vanilla or Forge) and the server will be installed automatically.  
 If you have chosen a server that supports mods or plugins, they can also be installed with a few clicks.
 
+Because the Backend and Frontend are seperated, there is a HTTP and WebSocket Api for interacting with MCWeb. Maybe a python api wrapper will be written, so you can automate stuff with your own scripts.
+
 ## Upcoming Features
 MCWeb will support multiple users. You can assign them permissions, so that they can't do anything stupid. When a friend only has to start a server, when it crashed, you can give them only the permission to start a server and they can't distract you in your server management.
-
-If you want to play a m
 
 Dynamic Server Management is a system that allows servers to run only when they are needed. As soon as a player tries to connect to the server, the server is started. When no one is playing, the server is automatically stopped to save resources.
 
