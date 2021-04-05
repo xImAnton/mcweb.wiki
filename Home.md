@@ -5,6 +5,5 @@ It is a server wrapper. This means that the server itself does not need to be mo
 
 MCWeb also has a few features that are not integrated into any Minecraft server. And again, it does not modify the server, but only interacts with the console, startup parameters or TCP port.
 
-Servers can be created with a simple menu where you just have to choose the server type (e.g. Vanilla or Forge) and the server will be installed automatically.
-
+Servers can be created with a simple menu where you just have to choose the server type (e.g. Vanilla or Forge) and the server will be installed automatically.  
 If you have chosen a server that supports mods or plugins, they can also be installed with a few clicks.
